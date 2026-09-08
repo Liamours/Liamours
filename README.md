@@ -1,4 +1,3 @@
-<!-- README.md is generated from TEMPLATE.md by .github/workflows/stats.yml. Edit TEMPLATE.md. -->
 <img src="https://raw.githubusercontent.com/Liamours/Liamours/main/assets/header-dark.svg#gh-dark-mode-only" alt="M. Rifqi Dzaky Azhad, deep learning for medical imaging and industrial AI, Telkom University"/>
 <img src="https://raw.githubusercontent.com/Liamours/Liamours/main/assets/header-light.svg#gh-light-mode-only" alt="M. Rifqi Dzaky Azhad, deep learning for medical imaging and industrial AI, Telkom University"/>
 
@@ -7,11 +6,9 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-E85D04?style=flat-square&logoColor=white)](https://portofolio-app-puce.vercel.app)
 [![Certificates](https://img.shields.io/badge/Certificates-0E7490?style=flat-square&logoColor=white)](https://t.ly/MPcDg)
 
-S1 Informatika at Telkom University, GPA 4.00 / 4.00, graduating 2027. Two journal papers and four conference papers across medical imaging, industrial computer vision, and multimodal learning.
+S1 Informatika at Telkom University, GPA 4.00 / 4.00, graduating 2027.
 
-Currently building Telplastina WBBS, a bone scintigraphy diagnostic application, and a multi-task chest X-ray platform.
-
-In the last year I pushed 621 commits and opened 35 pull requests across 10 public repositories.
+Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 
 ---
 
@@ -19,11 +16,11 @@ In the last year I pushed 621 commits and opened 35 pull requests across 10 publ
 
 | Project | Result | Status |
 |---|---|---|
-| [Bone metastasis diagnosis](https://github.com/Liamours/wbbs-nnunetv2)<br/>Hotspot detection, nnU-Net v2 segmentation, radiomics classification | Patient-level AUC 0.956, above EXINI (0.83 to 0.88) and BONENAVI (0.84 to 0.89) | Completed |
-| [Bird sound identification](https://github.com/Liamours/Research_Birdsound-Classification_Whisper-Implementation)<br/>MixIT source separation with fine-tuned BirdNET, 219 species | Macro F1 0.554 on the full test set. Macro F1 44.1% above baseline on the endemic and endangered subset | Completed |
+| [Bone metastasis diagnosis](https://github.com/Liamours/wbbs-nnunetv2)<br/>Hotspot detection, nnU-Net v2 segmentation, radiomics classification | Patient-level AUC 0.956, above EXINI and BONENAVI | Completed |
+| [NUSA Aves](https://github.com/Liamours/nusa-aves)<br/>Passive acoustic monitoring for endemic and endangered birds, fine-tuned BirdNET shipped as a Docker CLI and an offline Flutter app | Fine-tuning raised macro F1 from 53.56 to 65.90 across 200 species. One of 80 finalists, BRIN AIDeaNation 2026 | In Progress |
 | [Driver fatigue detection](https://github.com/TelU-TransTrack-Fatigue-Detection/transtrack-cloud-review)<br/>Facial landmark sequence model on mining fleet dashcams | Test accuracy 0.85, 11% F1 above the company baseline | Completed |
-| [Multimodal deepfake detection](https://github.com/Liamours/research-deepfake_classification)<br/>VideoMAE and Whisper encoders, modality-aware mixture of experts, domain-adversarial training | Intra-dataset F1 0.94, cross-dataset F1 0.60 across 223,445 segments | Completed |
-| Telplastina WBBS<br/>Bone scintigraphy diagnostic application, Vue 3 frontend with a Rust inference backend | Segmentation, hotspot detection, and BSI quantification in one deployable clinical tool | In Progress |
+| [Multimodal deepfake detection](https://github.com/Liamours/research-deepfake_classification)<br/>VideoMAE and Whisper encoders, modality-aware mixture of experts, domain-adversarial training | Intra-dataset F1 0.94, cross-dataset F1 0.60 | Completed |
+| Telplastina WBBS<br/>Bone scintigraphy diagnostic application, Vue 3 frontend with a Rust inference backend |  | In Progress |
 | [Retogen](https://github.com/Liamours/aplikasi_berbasis_platform-retogen)<br/>Article management platform with JWT auth and nested comments | 185 automated tests | Completed |
 
 ---
@@ -66,7 +63,7 @@ In the last year I pushed 621 commits and opened 35 pull requests across 10 publ
 
 **Models** nnU-Net v2, BiomedCLIP, VideoMAE, Whisper, BirdNET, DenseNet121, XGBoost, LightGBM
 
-**Tooling** MediaPipe, librosa, Conda, Git, LaTeX
+**Tooling** MediaPipe, librosa, Conda, LaTeX
 
 ---
 
