@@ -16,7 +16,7 @@ Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 
 | Project | Result | Status |
 |---|---|---|
-| [Bone metastasis diagnosis](https://github.com/Liamours/wbbs-nnunetv2)<br/>nnU-Net v2 skeletal segmentation, biomarker quantification, patient-level classification | Patient-level AUC 0.956, above EXINI and BONENAVI | Completed |
+| [Bone metastasis diagnosis](https://github.com/Liamours/wbbs-nnunetv2)<br/>nnU-Net v2 skeletal segmentation, biomarker quantification, patient-level classification | Segmentation into 12 anatomical regions and biomarker quantification, published in Knowledge-Based Systems and IJIES | Completed |
 | [NUSA Aves](https://github.com/Liamours/nusa-aves)<br/>Passive acoustic monitoring for endemic and endangered birds, fine-tuned BirdNET shipped as a Docker CLI and an offline Flutter app | Fine-tuning raised macro F1 from 53.56 to 65.90 across 200 species. One of 80 finalists, BRIN AIDeaNation 2026 | In Progress |
 | [Driver fatigue detection](https://github.com/TelU-TransTrack-Fatigue-Detection/transtrack-cloud-review)<br/>Data pipeline and inference service for a fatigue model on mining fleet dashcams | Built the data cleaning and labelling pipeline (71,129 clips) and the production inference service | Completed |
 | [Multimodal deepfake detection](https://github.com/Liamours/research-deepfake_classification)<br/>VideoMAE and Whisper encoders, modality-aware mixture of experts, domain-adversarial training | Intra-dataset F1 0.94, cross-dataset F1 0.60 | Completed |
