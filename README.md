@@ -24,9 +24,7 @@ Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 | Telrax<br/>Multi-task chest X-ray analysis platform, web application and CI pipeline | Redesigned the clinical web application and built its CI, including Playwright end-to-end tests | In Progress |
 | [Tuberculosis lesion localization](https://github.com/Liamours/research-cxr-localization)<br/>Two-stage chest X-ray pipeline: DenseNet121 classifier, YOLO detector | Best detector YOLO11m, mAP@0.5 0.808 over 17 variants. Classifier AUROC 0.77 on the external Montgomery set. Dataset audit found one public dataset is a full duplicate of another | In Progress |
 | [Tuberculosis severity scoring](https://github.com/Liamours/timika30k-dataset)<br/>Timika score from lung segmentation, per-zone opacification, cavity bonus; reproducible corpus pipeline | PSPNet lung segmentation Dice 0.870 against 138 radiologist-drawn masks | In Progress |
-| CoE BHT dashboard automation<br/>Retrieval-augmented generation over research documents (Docling, Ollama Llama) and SINTA, Google Scholar and DOI scrapers | Automated data collection for research KPI dashboards | Completed |
-| ADIKARA 2024 proposal<br/>Non-invasive diabetes detection from tongue images, MobileNetV2 and ViT | Best Proposal Honorable Mention | Completed |
-| [Retogen](https://github.com/Liamours/aplikasi_berbasis_platform-retogen)<br/>Article management platform with JWT auth and nested comments | 185 automated tests | Completed |
+| CoE BHT dashboard automation<br/>Retrieval-augmented generation over research documents (Docling, Ollama Llama) and SINTA, Google Scholar and DOI scrapers | Automated data collection for research KPI dashboards | Completed || [Retogen](https://github.com/Liamours/aplikasi_berbasis_platform-retogen)<br/>Article management platform with JWT auth and nested comments | 185 automated tests | Completed |
 
 ---
 
@@ -93,7 +91,7 @@ Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 |---|---|---|
 | 2nd place, team leader | GEMASTIK 2026, Scientific Paper Division, national final ([code](https://github.com/ferrets-forecasters/deepfake-reliable-detection)) | 2026 |
 | 1st place | Travlr Data Challenge | 2026 |
-| Best Proposal Honorable Mention, team leader | ADIKARA, School of Computing, Telkom University | 2024 |
+| Best Proposal Honorable Mention, team leader (diabetes detection from tongue images, MobileNetV2 and ViT) | ADIKARA, School of Computing, Telkom University | 2024 |
 | National qualifier, D3/D4/S1 category, one of 40 teams | Samsung Solve for Tomorrow | 2025 |
 | Finalist, national pitching round | BRIN AIDeaNation | 2026 |
 | Top 25 | Data Slayer 2.0 Data Science Competition | 2025 |
