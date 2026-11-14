@@ -6,7 +6,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-E85D04?style=flat-square&logoColor=white)](https://portofolio-app-puce.vercel.app)
 [![Certificates](https://img.shields.io/badge/Certificates-0E7490?style=flat-square&logoColor=white)](https://t.ly/MPcDg)
 
-S1 Informatika at Telkom University, GPA 4.00 / 4.00, graduating 2027.
+S1 Informatika at Telkom University, GPA 4.00 / 4.00, graduating May 2027.
 
 Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 
@@ -16,9 +16,9 @@ Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 
 | Project | Result | Status |
 |---|---|---|
-| [Bone metastasis diagnosis](https://github.com/Liamours/wbbs-nnunetv2)<br/>Hotspot detection, nnU-Net v2 segmentation, radiomics classification | Patient-level AUC 0.956, above EXINI and BONENAVI | Completed |
+| [Bone metastasis diagnosis](https://github.com/Liamours/wbbs-nnunetv2)<br/>nnU-Net v2 skeletal segmentation, biomarker quantification, patient-level classification | Patient-level AUC 0.956, above EXINI and BONENAVI | Completed |
 | [NUSA Aves](https://github.com/Liamours/nusa-aves)<br/>Passive acoustic monitoring for endemic and endangered birds, fine-tuned BirdNET shipped as a Docker CLI and an offline Flutter app | Fine-tuning raised macro F1 from 53.56 to 65.90 across 200 species. One of 80 finalists, BRIN AIDeaNation 2026 | In Progress |
-| [Driver fatigue detection](https://github.com/TelU-TransTrack-Fatigue-Detection/transtrack-cloud-review)<br/>Facial landmark sequence model on mining fleet dashcams | Test accuracy 0.85, 11% F1 above the company baseline | Completed |
+| [Driver fatigue detection](https://github.com/TelU-TransTrack-Fatigue-Detection/transtrack-cloud-review)<br/>Data pipeline and inference service for a fatigue model on mining fleet dashcams | Built the data cleaning and labelling pipeline (71,129 clips) and the production inference service | Completed |
 | [Multimodal deepfake detection](https://github.com/Liamours/research-deepfake_classification)<br/>VideoMAE and Whisper encoders, modality-aware mixture of experts, domain-adversarial training | Intra-dataset F1 0.94, cross-dataset F1 0.60 | Completed |
 | Telplastina WBBS<br/>Bone scintigraphy diagnostic application, Vue 3 frontend with a Rust inference backend |  | In Progress |
 | [Retogen](https://github.com/Liamours/aplikasi_berbasis_platform-retogen)<br/>Article management platform with JWT auth and nested comments | 185 automated tests | Completed |
@@ -34,6 +34,7 @@ Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 | Provider-Aware Contrastive Learning for Accommodation Quality Embeddings in Multi-Provider B2B Travel Platforms | ICoICT | 2026 | [Code](https://github.com/Liamours/icoict26-challenge-b2b_travel_platform) |
 | Gated Mixture-of-Experts Fusion for Multimodal Deepfake Detection Under Mixed Manipulation Scenarios | ICoDSA | 2026 | [Code](https://github.com/Liamours/research-deepfake_classification) |
 | PACT: Compliance Reporting in PPE Detection Based on Pose-Anchored Body Region Assignment | ICERA | 2026 | [Code](https://github.com/Liamours/viskom-safety_equipment) |
+| ScintiGround-38K: A Grounded Visual Question Answering Benchmark for Paired Anterior-Posterior Bone Scintigraphy | Journal of Imaging Informatics in Medicine | 2026 (accepted) | [Data](https://doi.org/10.5281/zenodo.23233757) |
 | [Deep Learning for Bird Identification Using Sound](https://ieeexplore.ieee.org/document/11233192) | ICITACEE | 2025 | |
 
 ---
@@ -74,8 +75,9 @@ Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 
 | Award | Event | Year |
 |---|---|---|
+| 2nd place, team leader | GEMASTIK 2026, Scientific Paper Division, national final ([code](https://github.com/ferrets-forecasters/deepfake-reliable-detection)) | 2026 |
 | 1st place | Travlr Data Challenge | 2026 |
-| Best Paper, team leader | ADIKARA, School of Computing, Telkom University | 2024 |
+| Best Proposal Honorable Mention, team leader | ADIKARA, School of Computing, Telkom University | 2024 |
 | Team leader | Samsung Solve for Tomorrow, national competition | 2025 |
 
 **Teaching**
@@ -98,6 +100,7 @@ Currently building Telplastina WBBS and a multi-task chest X-ray platform.
 | Certification | Issuer | Date |
 |---|---|---|
 | Azure AI Fundamentals | Microsoft | March 2026 |
-| Python Lanjutan Gold | Skilvul | July 2024 |
+| Google AI Professional Certificate | Google (Coursera) | October 2026 |
+| Google Data Analysis with Python Specialization | Google (Coursera) | October 2026 |
 
 </details>
