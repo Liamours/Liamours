@@ -6,14 +6,17 @@ I’m building **Telplastina**, an offline app for reviewing bone scans, and **T
 
 ## Selected research
 
-**[ScintiGround-38K](https://github.com/Liamours/wbbs-vlm-experiment)**<br>
-I built a benchmark to test whether a model can answer a question about a bone scan and point to the right lesion.
+[![ScintiGround-38K. Locating lesions on bone scans. Read the journal article.](https://raw.githubusercontent.com/Liamours/Liamours/refs/heads/main/assets/scintiground.png)](https://link.springer.com/article/10.1007/s10278-026-02567-x)
 
-**[Chest X-ray classification](https://github.com/Liamours/research-cxr-hierarchical_classification)**<br>
-A model can flag a subtype of pneumonia and still rule out pneumonia. I tested a training rule to reduce these contradictions.
+I built [ScintiGround-38K](https://github.com/Liamours/wbbs-vlm-experiment) to test whether a model can answer a question about a bone scan and mark the right lesion.
 
-**[Bird call identification](https://github.com/Liamours/nusa-aves)**<br>
-I adapted BirdNET to identify 200 bird species by sound. The app works offline, so it can recognise calls in the field.
+[![Classifying chest X-rays. Model attention map and IBIOMED 2026 poster. View the study code.](https://raw.githubusercontent.com/Liamours/Liamours/refs/heads/main/assets/chest-xrays.png)](https://github.com/Liamours/research-cxr-hierarchical_classification)
+
+A model can flag a subtype of pneumonia and still rule out pneumonia. I tested a [training rule](https://github.com/Liamours/research-cxr-hierarchical_classification) to reduce these contradictions.
+
+[![Identifying birds by their calls. Spectrogram and ICITACEE 2025 poster. Read the conference paper.](https://raw.githubusercontent.com/Liamours/Liamours/refs/heads/main/assets/bird-calls.png)](https://ieeexplore.ieee.org/document/11233192)
+
+I adapted BirdNET to recognise 200 bird species by sound. [NUSA Aves](https://github.com/Liamours/nusa-aves) identifies calls offline.
 
 ---
 
