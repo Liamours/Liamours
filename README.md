@@ -1,5 +1,5 @@
-<img src="https://raw.githubusercontent.com/Liamours/Liamours/main/assets/header-dark.svg?v=2#gh-dark-mode-only" alt="M. Rifqi Dzaky Azhad. Modelling, Computer Vision, and Medical Imaging. Telkom University."/>
-<img src="https://raw.githubusercontent.com/Liamours/Liamours/main/assets/header-light.svg?v=2#gh-light-mode-only" alt="M. Rifqi Dzaky Azhad. Modelling, Computer Vision, and Medical Imaging. Telkom University."/>
+<img src="https://raw.githubusercontent.com/Liamours/Liamours/refs/heads/main/assets/header-dark.svg#gh-dark-mode-only" alt="M. Rifqi Dzaky Azhad. Modelling, Computer Vision, and Medical Imaging. Telkom University."/>
+<img src="https://raw.githubusercontent.com/Liamours/Liamours/refs/heads/main/assets/header-light.svg#gh-light-mode-only" alt="M. Rifqi Dzaky Azhad. Modelling, Computer Vision, and Medical Imaging. Telkom University."/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1A1A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rifqiazhad0210/)
 [![Email](https://img.shields.io/badge/Email-1A1A1A?style=flat-square&logo=gmail&logoColor=white)](mailto:rifqiazhad21@gmail.com)
