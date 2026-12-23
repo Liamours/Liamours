@@ -1,6 +1,6 @@
 ![M. Rifqi Dzaky Azhad. Modelling, Computer Vision, and Medical Imaging.](https://raw.githubusercontent.com/Liamours/Liamours/refs/heads/main/assets/cover.svg)
 
-[Portfolio](https://portofolio-app-puce.vercel.app) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/rifqiazhad0210/) &nbsp; / &nbsp; [Email](mailto:rifqiazhad21@gmail.com) &nbsp; / &nbsp; [Certificates](https://t.ly/MPcDg)
+[Portfolio](https://portofolio-app-puce.vercel.app) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/rifqiazhad0210/) &nbsp; / &nbsp; [Email](mailto:rifqiazhad21@gmail.com)
 
 I’m building **Telplastina**, an offline app for reviewing bone scans, and **Telrax**, a platform for chest X-ray analysis.
 
@@ -42,7 +42,7 @@ I adapted BirdNET to identify 200 bird species by sound. The app works offline, 
 - **[Multimodal deepfake detection](https://github.com/Liamours/research-deepfake_classification)**<br>
   The detector uses VideoMAE and Whisper with a mixture of experts and domain-adversarial training. It runs faster than real time on a laptop GPU and reports whether audio or video drove each decision.
 - **CoE BHT dashboard automation**<br>
-  I automated publication tracking across SINTA, Google Scholar and DOI records. Staff can search research documents using Docling and Llama with Ollama.
+  I automated publication tracking across SINTA, Google Scholar and DOI records. I also built a document search tool with Docling, Llama and Ollama.
 - **[Retogen](https://github.com/Liamours/aplikasi_berbasis_platform-retogen)**<br>
   The article management platform supports nested comments and JWT authentication. The test suite includes 185 automated tests.
 
@@ -171,7 +171,7 @@ MediaPipe, librosa, Docling, Conda, LaTeX, Zotero, Parsifal
 <details>
 <summary><strong>Certifications and language tests</strong></summary>
 
-**Certifications**
+**[Certificates](https://t.ly/MPcDg)**
 
 - **Azure AI Fundamentals**<br>
   Microsoft, March 2026
